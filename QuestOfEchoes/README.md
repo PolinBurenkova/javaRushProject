@@ -147,7 +147,7 @@ QuestOfEchoes/
 │   ├── welcome.png
 │   ├── game.png
 │   ├── result.png
-│   └── java-professional-notes.md
+│   └── result-mobile.png
 └── src/
     ├── main/
     │   ├── java/com/javarush/quest/
@@ -184,7 +184,3 @@ QuestOfEchoes/
 - [x] Логика покрыта JUnit-тестами.
 - [x] Приветственная страница с предысторией.
 - [x] Проект залит на GitHub: [PolinBurenkova/javaRushProject → QuestOfEchoes](https://github.com/PolinBurenkova/javaRushProject/tree/main/QuestOfEchoes).
-
-## Конспект курса
-
-Подробный краткий конспект по всем 20 уровням и 143 лекциям лежит в [`docs/java-professional-notes.md`](docs/java-professional-notes.md).

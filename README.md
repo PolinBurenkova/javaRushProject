@@ -4,7 +4,6 @@ This repository serves as my central learning hub for the JavaUniversity curricu
 
 ## Модуль 3. Java Professional
 
-- [Краткий конспект по всем 20 уровням и 143 лекциям](QuestOfEchoes/docs/java-professional-notes.md)
 - [Финальный проект «Эхо Забвения»](QuestOfEchoes/README.md) — текстовый квест на Maven + Servlet + JSP + JSTL + Tomcat 9, с JUnit-тестами и сессией игрока.
 
 ### Другие проекты
