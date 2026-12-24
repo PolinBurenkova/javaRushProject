@@ -1,0 +1,17 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:url var="homeUrl" value="/welcome"/>
+<header class="topbar">
+    <a class="brand" href="${homeUrl}" aria-label="Эхо Забвения — на главную">
+        <span class="brand__mark" aria-hidden="true">Э</span>
+        <span class="brand__text">
+            <span class="brand__title">Эхо Забвения</span>
+            <span class="brand__subtitle">текстовый квест</span>
+        </span>
+    </a>
+    <c:if test="${not empty sessionScope.game}">
+        <div class="session-info">
+            <span class="session-info__player"><c:out value="${sessionScope.game.playerName}"/></span>
+            <span class="session-info__meta">завершено партий: ${sessionScope.game.gamesCompleted}</span>
+        </div>
+    </c:if>
+</header>

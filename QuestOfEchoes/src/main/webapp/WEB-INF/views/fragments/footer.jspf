@@ -1,0 +1,5 @@
+<%@ page pageEncoding="UTF-8" %>
+<footer class="footer">
+    <span>Эхо Забвения</span>
+    <span>Java Professional · Servlet / JSP / JSTL · Tomcat 9</span>
+</footer>
