@@ -183,7 +183,7 @@ QuestOfEchoes/
 - [x] Информация хранится в сессии: имя, путь, флаги, число завершённых партий.
 - [x] Логика покрыта JUnit-тестами.
 - [x] Приветственная страница с предысторией.
-- [ ] Проект залит на GitHub — локальный репозиторий подготовлен; отправка зависит от доступа к удалённому репозиторию.
+- [x] Проект залит на GitHub: [PolinBurenkova/javaRushProject → QuestOfEchoes](https://github.com/PolinBurenkova/javaRushProject/tree/main/QuestOfEchoes).
 
 ## Конспект курса
 
